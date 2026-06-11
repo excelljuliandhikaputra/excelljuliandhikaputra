@@ -8,7 +8,7 @@
 ## About Me
 
 - 📍 Indonesia
-- 🎯 Goal: Become a Machine Learning Engineer / Software Engineer
+- 🎯 Goal: Become a Software Engineer / Machine Learning Engineer
 - 📚 Currently studying Python, Git, GitHub, and Computer Science fundamentals
 - 🤝 Open to collaboration on beginner-friendly projects
 
@@ -24,21 +24,6 @@
 - VS Code
 - Android Studio
 
-### Areas of Interest
-- Artificial Intelligence
-- Machine Learning
-- Mobile Development
-- Backend Development
-- Cloud Computing
-
-## Learning Journey
-
-✅ Git & GitHub
-✅ Python Basics
-🔄 Data Structures & Algorithms
-🔄 Machine Learning Fundamentals
-⏳ Deep Learning
-⏳ Cloud Technologies
 
 ## GitHub Statistics
 
