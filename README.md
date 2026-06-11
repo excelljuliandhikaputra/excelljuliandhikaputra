@@ -33,10 +33,24 @@
 
 ## Learning Journey
 
-```text
 ✅ Git & GitHub
 ✅ Python Basics
 🔄 Data Structures & Algorithms
 🔄 Machine Learning Fundamentals
 ⏳ Deep Learning
 ⏳ Cloud Technologies
+
+## GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=excelljuliandhikaputra&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=excelljuliandhikaputra&layout=compact)
+
+## Contact
+
+- GitHub: https://github.com/excelljuliandhikaputra
+- LinkedIn: https://www.linkedin.com/in/excell-juliandhika-putra
+
+---
+
+Thank you for visiting my profile.
