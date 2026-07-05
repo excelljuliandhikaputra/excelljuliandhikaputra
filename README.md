@@ -27,9 +27,9 @@
 
 ## GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=excelljuliandhikaputra&show_icons=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=excelljuliandhikaputra&show_icons=true&theme=github_dark)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=excelljuliandhikaputra&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=excelljuliandhikaputra&layout=compact&theme=github_dark)
 
 ## Contact
 
