@@ -1,14 +1,14 @@
 # Hi, I'm Excell Juliandhika Putra 👋
 
-🎓 Incoming Computer Science Student  
-💻 Interested in Software Engineering, Mobile Development, and AI/ML  
+🎓 Informatics Engineering / Computer Science Student  
+💻 Interested in Software Engineering, Data Science, and AI/ML  
 🌱 Currently learning Programming, Data Structures, and Machine Learning Fundamentals  
 🚀 Passionate about building useful technology and continuously improving my skills
 
 ## About Me
 
 - 📍 Indonesia
-- 🎯 Goal: Become a Software Engineer / Machine Learning Engineer
+- 🎯 Goal: Become a Software Engineer / AI Engineer
 - 📚 Currently studying Python, Git, GitHub, and Computer Science fundamentals
 - 🤝 Open to collaboration on beginner-friendly projects
 
