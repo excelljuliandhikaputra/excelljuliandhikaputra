@@ -27,7 +27,7 @@
 
 ## GitHub Statistics
 
-[![Excell's GitHub stats](https://github-stats-extended.vercel.app/api?username=excelljuliandhikaputra&layout=compact&theme=github_dark&hide_border=true)](https://github.com/stats-organization/github-stats-extended)
+[![Excell's GitHub stats](https://github-stats-extended.vercel.app/api?username=excelljuliandhikaputra&rank_icon=github&include_all_commits=true&theme=dark_github)](https://github.com/stats-organization/github-stats-extended)
 
 ![](https://github-readme-stats-five-alpha-29.vercel.app/api/top-langs/?username=excelljuliandhikaputra&layout=compact&theme=github_dark&hide_border=true)
 
